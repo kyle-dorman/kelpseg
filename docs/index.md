@@ -10,6 +10,7 @@ The [selected model](experiments.md#current-planet-8-band-b0-baseline) is the
 | Organize, check, clean, chip and select sources | [Preparation guide](guides/preparation.md) |
 | Set training options, use bundles or resume | [Training guide](guides/training.md) |
 | Map imagery and score saved predictions | [Prediction and reporting](guides/prediction_reporting.md) |
+| Run the trained four-band model on your own TIFFs | [Four-band prediction walkthrough](guides/predict_planet4.md) |
 | Preview augmentation or inspect shoreline/temporal diagnostics | [Diagnostics](guides/diagnostics.md) |
 | Set up a GPU host | [GPU setup](gpu_setup.md) |
 | Restore current CA/BC releases | [Release reference](reference/ca_bc_release.md) |

@@ -165,6 +165,9 @@ limits figure output, not the scoring footprint or peak raster memory.
 
 ## Predict cleaned source TIFFs
 
+See the [four-band prediction walkthrough](predict_planet4.md) for the trained
+RGB+NIR model.
+
 `predict` maps imagery without reading labels or requiring training chips/splits.
 Run cleanup once and retain its cleaned TIFFs; prediction does not clean again.
 Inputs must be uint16 GeoTIFFs with internal CRS/transform, declared `nodata=0`
